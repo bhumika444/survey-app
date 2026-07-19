@@ -5,16 +5,25 @@ A lightweight, efficient full-stack survey management application built with Vit
 ## Project Overview
 The application enables users to manage survey workflows, including creating surveys, capturing responses, and handling basic authentication. It is optimized for rapid development and straightforward testing.
 
-## Technical Stack
-*   **Frontend:** React with Vite (optimized for speed and hot module replacement).
-*   **Backend:** Node.js + Express.
-*   **Database:** SQLite (chosen for zero-configuration, file-based portability).
-*   **API Architecture:** RESTful endpoints (`/survey`, `/responses`, `/auth`).
+## Technical Stack & Dependencies
+
+### Frontend
+*   **Core Framework:** React (via Vite for optimized build performance and hot module replacement).
+*   **Key Dependencies:** 
+    *   `react` / `react-dom`
+
+### Backend
+*   **Runtime & Server:** Node.js with Express.
+*   **Database:** SQLite (using the `sqlite3` or `better-sqlite3` driver) for a zero-configuration, file-based database.
+*   **Key Dependencies:**
+    *   `express`
+    *   `sqlite3` (or your specific SQLite wrapper)
+    *   `cors` (for handling cross-origin requests between Vite and Express)
 
 ## Design Choices & Trade-offs
 *   **Performance:** Vite was selected for the frontend to ensure a fast developer experience and efficient build times.
 *   **Simplicity:** SQLite was chosen as the database solution to minimize setup overhead—allowing for immediate cloning and running of the application without external database dependencies.
-*   **Architecture:** The current API design emphasizes a modular approach, keeping endpoints distinct and focused on their respective domains.
+*   **Architecture:** The current API design emphasizes a minimal RESTful approach (`/survey`, `/responses`, `/auth`), keeping endpoints distinct and focused on their respective domains.
 
 ## Future Roadmap
 To further improve scalability and robustness, the following enhancements are planned:
@@ -28,9 +37,11 @@ To further improve scalability and robustness, the following enhancements are pl
 *   Node.js (v18+)
 *   npm
 
-### Installation
+### Installation & Setup
 
-1. Clone the repository:
+1. **Clone the repository:**
    ```bash
    git clone [https://github.com/bhumika444/survey-app](https://github.com/bhumika444/survey-app)
    cd survey-app
+```markdown
+* [Assignment Walkthrough & Demo Video](https://drive.google.com/file/d/1_Exjvhw4DmDvn9vHnMQwML-3sqcncT46/view?usp=drive_link)
