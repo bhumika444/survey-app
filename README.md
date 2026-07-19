@@ -43,5 +43,4 @@ To further improve scalability and robustness, the following enhancements are pl
    ```bash
    git clone [https://github.com/bhumika444/survey-app](https://github.com/bhumika444/survey-app)
    cd survey-app
-```markdown
 * [Assignment Walkthrough & Demo Video](https://drive.google.com/file/d/1_Exjvhw4DmDvn9vHnMQwML-3sqcncT46/view?usp=drive_link)
